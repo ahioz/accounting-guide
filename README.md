@@ -4,7 +4,7 @@
 
 | Guide | English | العربية |
 |---|---|---|
-| **Every IFRS number, and what it means** | [PDF](01-ifrs-numbers/English/IFRS_Numbers_EN.pdf) · [Read online](01-ifrs-numbers/English/) | [PDF](01-ifrs-numbers/Arabic/IFRS_Numbers_AR.pdf) · [اقرأ على الصفحة](01-ifrs-numbers/Arabic/) |
+| **Every IFRS number, and what it means** | [PDF](01-ifrs-numbers/English/IFRS_Numbers_EN.pdf) · [⬇](https://github.com/ahioz/accounting-guide/raw/main/01-ifrs-numbers/English/IFRS_Numbers_EN.pdf) · [Read online](01-ifrs-numbers/English/) | [PDF](01-ifrs-numbers/Arabic/IFRS_Numbers_AR.pdf) · [⬇](https://github.com/ahioz/accounting-guide/raw/main/01-ifrs-numbers/Arabic/IFRS_Numbers_AR.pdf) · [اقرأ على الصفحة](01-ifrs-numbers/Arabic/) |
 
 More guides will be added here over time.
 
